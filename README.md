@@ -150,8 +150,8 @@ A quaternion saves a rotation as one axis and one angle, so this cannot happen.
 
 | Member | Work |
 |---|---|
-| Anisa Abdulla | Game idea and design (story, goal, firewood area, look of the forest), testing in Unity and changes, demo video, presentation. |
-| Anida Bekjiri | Milestone 1 proposal and the *Forest Explorer* theme, _(Anida: add your work)_ |
+| Anisa Abdulla | The game idea, its meaning and the core gameplay (lost explorer, collect firewood, find the matches, light the fire before night). Added the character and made her move with the walk, run and jump animations. The firewood, the campfire and the fire effects in the woods. Testing in Unity and changes, demo video and presentation. |
+| Anida Bekjiri | Milestone 1 proposal and the *Forest Explorer* theme. Created the first forest scene: the tent, the forest path and the trees. _(Anida: add anything else you did)_ |
 
 ## Credits & licenses
 
