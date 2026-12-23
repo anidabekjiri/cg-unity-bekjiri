@@ -1,6 +1,6 @@
 # Forest Explorer: The Last Campfire 🔥🌲
 
-**▶ Live version:** _(add GitHub Pages link)_  
+**▶ Live version (Unity Play):** https://play.unity.com/api/v1/games/game/39a93a8b-ff40-4e6f-96fb-425e592fcb3c/build/latest/frame  
 **🎬 Demo video:** _(add video link)_  
 **📦 Release v1.0:** _(add release link)_
 
@@ -144,7 +144,7 @@ A quaternion saves a rotation as one axis and one angle, so this cannot happen.
 1. Install Unity 6000.6.6f1 with Web and Windows build support.
 2. Run `git lfs install`, then clone the repository.
 3. Open the project in Unity Hub, open `Assets/Scenes/ForestCamp.unity` and press Play.
-4. Build: File → Build Profiles → Web (into `docs/`) or Windows.
+4. Build: File → Build Profiles → Web (published to Unity Play) or Windows.
 
 ## Team contribution
 
