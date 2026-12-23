@@ -30,7 +30,7 @@ With this game we wanted to show all the topics from the course in one project.
 ![Map view](Docs/Screenshots/05_map_view_orthographic.jpg)  
 Map view (orthographic camera) and the debug menu with FPS.
 
-_GIF: (add `Docs/Screenshots/gameplay.gif`)_
+![Gameplay: open the crate, find the matches and light the fire](Docs/Screenshots/gameplay.gif)
 
 ## Controls
 
